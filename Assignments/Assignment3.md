@@ -57,6 +57,8 @@ A harness is the set of files your agent reads before it works: an entry file su
 | [`in-your-own-words`](https://github.com/cursor/plugins/tree/main/pstack/skills/in-your-own-words) | pstack | The agent restates what it thinks your goal and problem are, so you can catch a misunderstanding before it builds anything |
 | [`handoff`](https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff) | mattpocock/skills | Compacts a long conversation into a handoff document, so a fresh session can pick up the work |
 | [`human-call`](https://github.com/bipin-a/icm-software-workspace-template/tree/main/.agents/skills/human-call) | ICM template | Decides whether the agent should act, investigate or ask you, so it only stops for real decisions |
+| [`decision-ladder`](https://github.com/bipin-a/icm-software-workspace-template/tree/main/.agents/skills/decision-ladder) | ICM template | Type `/decision-ladder` to have one pending decision laid out in 12 short parts: context, options and their costs, the agent's pick, whether it can be undone, and the evidence behind it. You can answer from the reply alone. It uses the ladder from `human-call`, so install both |
+| [`ketchup`](https://github.com/bipin-a/icm-software-workspace-template/tree/main/.agents/skills/ketchup) | ICM template | Type `/ketchup` after stepping away to be caught up on the chat since your last message: where things stand, how they got there, and what's next. It leads with any decisions waiting on you, and it changes nothing while it reports |
 
 **Then build a hybrid with your agent.**
 
